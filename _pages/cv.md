@@ -1,16 +1,18 @@
 ---
-layout: archive
-title: "CV"
+layout: minimal
+title: Curriculum vitae
+lang: en
+root: /
 permalink: /cv/
-author_profile: true
+other_lang: ja
+other: /ja/cv/
+style: article
 redirect_from:
-  - /resume
+- /resume
 ---
 
-{% include base_path %}
-
 Education
-======
+------
 * Ph.D in Astronomy, Tohoku University, June 2017
   * Supervisor: Prof. Takashi Ichikawa and Prof. Masayuki Akiyama
 * M.S. in Astronomy, Tohoku University, March 2014
@@ -18,8 +20,8 @@ Education
 * B.S. in Astronomy, Tohoku University, March 2012
 
 Work experience
-======
-* February 2026 -: Associate Professor
+------
+* February 2026 – present: Associate Professor
   * Astronomical Institute, Tohoku University
 
 * December 2021 - January 2026: Assistant Scientist 
@@ -45,11 +47,11 @@ Work experience
   * University of California, Los Angeles.
     * Supervisor: Prof. Tommaso Treu and Dr. Louis Abramson
   * Duties included: 
-    * Structural analyese of galaxies in the Hubble Frontier Fields
+    * Structural analysis of galaxies in the Hubble Frontier Fields
 
 
 Fellowship Awards
-======
+------
 * 2014 - 2017: Japan Society for the Promotion of Science (JSPS), DC1 Fellow
   * Annual research grant 900K JPY
 
@@ -61,14 +63,14 @@ Fellowship Awards
 
 
 Awards and Research Grants
-======
+------
 * 2026：JWST Cycle 5 GO program
   * "LUCID: Unveiling Galaxies Below the 1% Solar Metallicity Floor through Cosmic Telescopes" [“LUCID”](https://www.stsci.edu/jwst-program-info/program/?program=10341)
 
 * 2023: <a href='http://www.senshu.phys.tohoku.ac.jp/prize.html#p19'>The 19th Morita Memorial Award by Tohoku University</a>
   * <a href='https://youtu.be/eHYSDWYjMgk?si=0sKP9vLbj_PLKygb'>Ceremony talk (Japanese)</a>
 
-* 2023年：JWST Cycle 2 GO program
+* 2023: JWST Cycle 2 GO program
   * “A NIRCam Pure-Parallel Imaging Survey of Galaxies Across the Universe” [BEACON-JWST](https://beacon-jwst.github.io)
   
 * 2020: The STScI Achievement Award
@@ -85,7 +87,7 @@ Awards and Research Grants
 
 
 Community Service
-======
+------
 * Journal Referee, ApJ, MNRAS, AA, Nature Astronomy.
 * Subaru Telescope, external reviewer.
 * JWST Proposal panelist (Cycles 2,3)

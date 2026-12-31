@@ -1,17 +1,22 @@
 ---
-layout: archive
-title: "論文"
+layout: minimal
+title: 論文
+lang: ja
+root: /ja/
 permalink: /ja/publications/
-author_profile: true
+other_lang: en
+other: /publications/
+style: article
 ---
-{% include base_path %}
 
-[English](/publications/)
+{% include selected-papers.html %}
 
-{% if author.googlescholar %}
-論文リストは [Google Scholar profile]({{author.googlescholar}}) でもご覧いただけます。
-{% endif %}
+## 論文一覧
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+
+
+- [筆頭著者論文リスト](https://ui.adsabs.harvard.edu/user/libraries/bh6bqUjWRuueUg_mlM7Tnw)
+- [共著論文リスト](https://ui.adsabs.harvard.edu/user/libraries/kKIdRivTREG-CRk8GkYVyQ)
+
+
+- [Google Scholar]({{ site.author.googlescholar }})

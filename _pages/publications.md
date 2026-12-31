@@ -1,14 +1,22 @@
 ---
-layout: archive
-title: "Publications"
+layout: minimal
+title: Publications
+lang: en
+root: /
 permalink: /publications/
-author_profile: true
+other_lang: ja
+other: /ja/publications/
+style: article
 ---
 
-* <a href='https://ui.adsabs.harvard.edu/user/libraries/bh6bqUjWRuueUg_mlM7Tnw'>List of First Author Papers</a>
+{% include selected-papers.html %}
 
-* <a href='https://ui.adsabs.harvard.edu/user/libraries/kKIdRivTREG-CRk8GkYVyQ'>List of Co-author Papers</a>
+## Publication lists
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+
+
+- [First-author papers on ADS](https://ui.adsabs.harvard.edu/user/libraries/bh6bqUjWRuueUg_mlM7Tnw)
+- [Co-authored papers on ADS](https://ui.adsabs.harvard.edu/user/libraries/kKIdRivTREG-CRk8GkYVyQ)
+
+
+- [Google Scholar]({{ site.author.googlescholar }})
