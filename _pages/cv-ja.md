@@ -1,14 +1,15 @@
 ---
-layout: archive
-title: "略歴"
+layout: minimal
+title: 略歴
+lang: ja
+root: /ja/
 permalink: /ja/cv/
-author_profile: true
+other_lang: en
+other: /cv/
+style: article
 ---
-{% include base_path %}
 
-[English](/cv/)
-
-# 学歴
+## 学歴
 
 - 2017年6月　東北大学大学院 理学研究科 天文学専攻 博士課程修了（博士・理学）
   - 指導教員：市川隆 教授、秋山正幸 教授
@@ -16,7 +17,7 @@ author_profile: true
   - 指導教員：市川隆 教授
 - 2012年3月　東北大学 理学部 宇宙地球物理学科 卒業
 
-# 職歴
+## 職歴
 
 - 2026年2月–現在：准教授
   - 東北大学 天文学教室
@@ -40,7 +41,7 @@ author_profile: true
   - 指導教員：Prof. Tommaso Treu, Dr. Louis Abramson
   - 研究内容：Hubble Frontier Fields銀河の構造解析
 
-# フェローシップ
+## フェローシップ
 
 - 2014年–2017年：日本学術振興会 特別研究員 DC1
   - 年間研究費：90万円
@@ -49,7 +50,7 @@ author_profile: true
 - 2012年–2014年：東北大学 DIARE Master Fellow
   - 年間研究費：10万円
 
-# 受賞・研究費
+## 受賞・研究費
 
 - 2026年：JWST Cycle 5 GO program
   - "LUCID: Unveiling Galaxies Below the 1% Solar Metallicity Floor through Cosmic Telescopes" [“LUCID”](https://www.stsci.edu/jwst-program-info/program/?program=10341)
@@ -72,7 +73,7 @@ author_profile: true
   - “The brightest galaxies in the first 700 Myr: Building Hubble's legacy of large area IR imaging for JWST and beyond”
   - 500 pure-parallel orbits
 
-# コミュニティ活動
+## コミュニティ活動
 
 - [ニュートン別冊　新・ゼロからわかる宇宙論（2025年7月22日発売）](https://www.newtonpress.co.jp/separate/back_astronomy/mook_250722_3.html) 監修 
 - Journal Referee: ApJ, MNRAS, AA, Nature Astronomy

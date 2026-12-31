@@ -1,17 +1,26 @@
 ---
-layout: archive
-title: "GitHub Code"
+layout: minimal
+title: Software
+lang: en
+root: /
 permalink: /github/
-author_profile: true
+other_lang: ja
+other: /ja/github/
+style: article
 ---
 
-{% include base_path %}
+## [NIRSpec MSA Planner ↗](https://github.com/mtakahiro/nirspec-msa-planner)
 
-* <a href='https://github.com/mtakahiro/gsf'>gsf</a>
-  * Grism SED Fitting code 
+Check shutter assignments and spectral coverage in JWST observation plans.
 
-* <a href='https://github.com/mtakahiro/bbpn'>bbpn</a>
-  * Bye Bye Pink Noise (BBPN)
+## [gsf ↗](https://github.com/mtakahiro/gsf)
 
-* <a href='https://github.com/mtakahiro/tweakseg'>tweakseg</a>
-  * Segmentation map Tweaking code
+Fit spectral energy distributions and grism spectra.
+
+## [Bye Bye Pink Noise ↗](https://github.com/mtakahiro/bbpn)
+
+Remove correlated noise from images.
+
+## [tweakseg ↗](https://github.com/mtakahiro/tweakseg)
+
+Edit segmentation maps for astronomical sources.

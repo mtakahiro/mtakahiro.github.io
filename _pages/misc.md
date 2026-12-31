@@ -1,19 +1,15 @@
 ---
-layout: archive
-title: "Misc."
+layout: minimal
+title: Bluegrass
+lang: en
+root: /
 permalink: /misc/
-author_profile: true
+other_lang: ja
+other: /ja/misc/
+style: article
 ---
-Anything else? 
 
-**Yes! I'm a big bluegrass fan!**
+I’m a big bluegrass fan. Here are two performances from my time in Sendai and Baltimore.
 
-[![Watch the video](https://img.youtube.com/vi/K7ErkjTH0bk/default.jpg)](https://youtu.be/K7ErkjTH0bk)
-
-A video clip of us performing at Rakuten Kobo Stadium (a home stadium of one of the professinal baseball teams in Japan) in 2014. Sendai, Miyagi.
-
-
-[![Watch the video](https://img.youtube.com/vi/V0AcojdNuPk/default.jpg)](https://youtu.be/V0AcojdNuPk?t=174)
-
-Another video clip from 2019, when <a href='https://www.facebook.com/ghostsugar/'>we</a> opened for Del McCoury Band at the Gordon Center in Baltimore MD.
-
+- [2014 · Rakuten Kobo Stadium, Sendai](https://youtu.be/K7ErkjTH0bk)
+- [2019 · Opening for the Del McCoury Band, Gordon Center, Baltimore](https://youtu.be/V0AcojdNuPk?t=174) · [Ghost Sugar](https://www.facebook.com/ghostsugar/)
